@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #750a3c;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.container{
+    height: 80%;
+    width: 90%;
+    background-color: #f6dcc4;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #2e1a05;
+    display: flex;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.img,
+.cadastro{
+    width: 50%;
+    height: 100%;
+}
+
+/* SUA IMAGEM NÃO APARECEU PORQUE ESTAVA FALTANDO O VIRGULA NO .img, .cadastro */
+.img{
+    background-image:url("../styles/imagem.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+.cadastro {
+    padding-left: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cadastro h1{
+    color: #750a3c;
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+form #nome,
+form #idade{
+    width: calc(50% - 5px);
+}
+
+form #email,
+form #password,
+form #tel{
+    width: 100%;
+}
+
+form input{
+    padding: 15px 20px;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    background-color: #750a3c;
+    color: #fff
+}
+
+form input::placeholder{
+    color: #fff;
+}
+
+form .sexo,
+form select{
+    width: calc(50% - 5px);
+}
+
+form .sexo{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+form .sexo{
+    display: flex;
+}
+
+select{
+    background-color: #fff;
+    padding: 15px 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.buttons {
+    width: 100%;
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.button{
+    width: 100%;
+    color: #fff;
+    background-color: #750a3c;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 15px;
+}
